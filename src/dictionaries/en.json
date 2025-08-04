@@ -1,0 +1,417 @@
+{
+  "hero":{
+    "title":"ROYAL TACOS",
+    "menu":"Menu",
+    "about":"About",
+    "contact":"Contact",
+    "login":"Login",
+    "signup":"Register",
+    "logout":"Logout",
+    "cart":"Cart",
+    "admin":"Admin",
+    "profile":"Profile"
+    },
+    "experience": {
+      "title": "Experience Royal Taco Perfection",
+      "description": "Indulge in our gourmet tacos crafted with premium ingredients and culinary expertise. Every bite is a royal experience worth savoring."
+    },
+    "buttons": {
+      "orderNow": "Order Now",
+      "moreInfo": "More Information"
+    },
+    "bestSeller": {
+      "title": "BEST SELLERS",
+      "subtitle": "Our Royal Selection",
+      "description": "Discover our most beloved tacos, crafted with premium ingredients and served with royal flair. Each taco is a masterpiece of flavor and presentation.",
+      "noProducts": "No products found",
+      "adjustSearch": "Try adjusting your search or filter",
+      "viewAllMenu": "View All Menu"
+    },
+    "ourHistory": {
+      "title": "Our Royal Story",
+      "description": "Since 2015, we have been creating exceptional culinary experiences with our gourmet tacos, combining Mexican tradition with French innovation."
+    },
+    "artOfTaco": {
+      "title": "The Art of the Perfect Taco",
+      "description": "It all started in a small Parisian kitchen where our founder chef, passionate about authentic Mexican cuisine, decided to revolutionize the traditional taco experience.",
+      "details": "Every recipe is the result of years of research and perfection, using only premium ingredients sourced directly from local and Mexican producers."
+    },
+    "award": {
+      "title": "Awarded 'Best Taco in France' 2023"
+    },
+    "ourValues": {
+      "title": "Our Royal Values",
+      "description": "Every taco we serve reflects our commitment to excellence and authenticity.",
+      "values": {
+        "passion": "Every taco is prepared with love and dedication by our passionate chefs.",
+        "quality": "We meticulously select the finest ingredients for a unique experience.",
+        "community": "We create genuine connections with our customers and local community."
+      }
+    },
+    "ourTeam": {
+      "title": "Our Royal Team",
+      "description": "Meet the culinary artisans who bring your favorite tacos to life.",
+      "teamMembers": [
+        {
+          "name": "Chef Martinez",
+          "role": "Executive Chef",
+          "experience": "15 years of experience in authentic Mexican cuisine"
+        },
+        {
+          "name": "Sophie Dubois",
+          "role": "Manager",
+          "expertise": "Expert in customer service and team management"
+        },
+        {
+          "name": "Lucas Bernard",
+          "role": "Sous-Chef",
+          "expertise": "Specialist in homemade sauces and marinades"
+        }
+      ]
+    },
+    "footer": {
+      "brand": "Royal Tacos",
+      "slogan": "Gourmet tacos since 2015",
+      "location": "Paris 75001",
+      "contact": "01 23 45 67 89",
+      "links": {
+        "home": "Home",
+        "menu": "Menu",
+        "about": "About",
+        "contact": "Contact"
+      },
+      "copyright": "© 2024 Royal Tacos. Made with love in Paris.",
+      "legal": "Terms & Conditions"
+    },
+
+    "about": {
+      "heroTitle": "Royal History",
+      "heroSubtitle": "Since 2015, we've been crafting exceptional culinary experiences with gourmet tacos, blending Mexican traditions with French innovation.",
+      "storyTitle": "The Art of Perfect Tacos",
+      "storyParagraph1": "It all began in a small kitchen in Paris, where our founder, a chef passionate about authentic Mexican cuisine, decided to redefine the traditional taco experience.",
+      "storyParagraph2": "Every recipe is the result of years of research and refinement, using premium ingredients sourced directly from local and Mexican producers.",
+      "award": "Awarded 'Best Tacos in France' in 2023",
+      "valuesTitle": "Our Royal Values",
+      "valuesSubtitle": "Every taco we serve reflects our commitment to excellence and authenticity.",
+      "passionTitle": "Passion",
+      "passionText": "Every taco is prepared with love and dedication by our passionate chefs.",
+      "qualityTitle": "Quality",
+      "qualityText": "We carefully select the finest ingredients for a unique experience.",
+      "communityTitle": "Community",
+      "communityText": "We build genuine connections with our customers and local community.",
+      "teamTitle": "Our Royal Team",
+      "teamSubtitle": "Meet the artisans who bring your favorite tacos to life.",
+      "chefName": "Chef Martinez",
+      "chefRole": "Executive Chef",
+      "team": [
+        {
+          "name": "Chef Martinez",
+          "role": "Executive Chef",
+          "description": "15 years of experience in authentic Mexican cuisine"
+        },
+        {
+          "name": "Sophie Dubois",
+          "role": "Manager",
+          "description": "Expert in customer service and team management"
+        },
+        {
+          "name": "Lucas Bernard",
+          "role": "Sous-Chef",
+          "description": "Specialist in homemade sauces and marinades"
+        }
+      ]
+    },
+    "contact": {
+      "title": "Contact Our Team",
+      "intro": "A question, a suggestion, or want to book? Our royal team is at your disposal to offer you the best possible experience.",
+      "contactInfoTitle": "Contact Information",
+      "address": "123 Royal Tacos Street\n75001 Paris, France",
+      "phone": "+33 1 23 45 67 89",
+      "email": "contact@royaltacos.fr",
+      "openingHoursTitle": "Opening Hours",
+      "openingHours": {
+        "mondayThursday": "Monday - Thursday: 11:30 AM - 10:00 PM",
+        "fridaySaturday": "Friday - Saturday: 11:30 AM - 11:00 PM",
+        "sunday": "Sunday: 12:00 PM - 9:00 PM"
+      },
+      "findUsTitle": "Find Us Easily",
+      "findUs": "Châtelet Metro - Lines 1, 4, 7, 11, 14",
+      "faqTitle": "Frequently Asked Questions",
+      "faqDescription": "Quickly find answers to the most common questions.",
+      "faq": [
+        {
+          "question": "Can I order online?",
+          "answer": "Yes! You can place orders directly on our website or via our mobile app. Delivery available within a 5 km radius."
+        },
+        {
+          "question": "Do you accept reservations?",
+          "answer": "We recommend booking, especially on weekends. Contact us by phone or via the form above."
+        },
+        {
+          "question": "Do you have vegetarian options?",
+          "answer": "Of course! Our menu offers several vegetarian and vegan options, just as delicious as our traditional tacos."
+        },
+        {
+          "question": "Do you offer catering services?",
+          "answer": "Yes, we organize private and professional events. Contact us to discuss your specific needs."
+        }
+      ],
+      "callToActionTitle": "Want to Taste Our Creations?",
+      "callToActionText": "Don't waste any more time and discover now our royal gourmet taco menu.",
+      "buttons": {
+        "orderNow": "Order Now",
+        "learnMore": "Learn More"
+      },
+      "form": {
+        "title": "Contact Us",
+        "description": "For any questions, please fill out the form below.",
+        "message":" Send Us a Message ",
+        "labels": {
+          "firstname": "FirstName",
+          "lastName":"LastName",
+          "phone": "Phone",
+          "email": "Email",
+          "subject": "Subject",
+          "message":"Message"
+        },
+        "placeholders": {
+          "fullName": "Your full name",
+          "phone": "Your phone number",
+          "email": "Your email address",
+          "subject": "Subject of your message"
+        },
+        "button": "Send"
+      }
+    } ,
+    "auth":{
+      "login": {
+        "title": "Welcome Back",
+        "remmember me":"Remember Me" ,
+        "name": {
+          "label": "Name",
+          "placeholder": "Enter your name"
+        },
+        "email": {
+          "label": "Email",
+          "placeholder": "Enter your email"
+        },
+        "password": {
+          "label": "Password",
+          "placeholder": "Enter your password"
+        },
+        "submit": "Login",
+        "authPrompt": {
+          "message": "Don't have an account? ",
+          "signUpLinkText": "Sign Up"
+        }
+      },
+      "register": {
+        "title": "Register",
+        "name": {
+          "label": "Name",
+          "placeholder": "Enter your name"
+        },
+        "email": {
+          "label": "Email",
+          "placeholder": "Enter your email"
+        },
+        "password": {
+          "label": "Password",
+          "placeholder": "Enter your password"
+        },
+        "confirmPassword": {
+          "label": "Confirm Password",
+          "placeholder": "Re-enter your password"
+        },
+        "submit": "Register",
+        "authPrompt": {
+          "message": "Already have an account? ",
+          "loginLinkText": "Login"
+        }
+      }
+    },
+    "validation": {
+      "nameRequired": "Name is required",
+      "validEmail": "Must be a valid email",
+      "passwordMinLength": "Password must be at least 6 characters",
+      "passwordMaxLength": "Password must be at most 40 characters",
+      "confirmPasswordRequired": "Confirm Password is required",
+      "passwordMismatch": "Password do not match"
+    },
+    "messages": {
+      "userNotFound": "User not found",
+      "incorrectPassword": "Incorrect password",
+      "loginSuccessful": "Login successful",
+      "unexpectedError": "An unexpected error occurred",
+      "userAlreadyExists": "User already exists.",
+      "accountCreated": "Account created successfully",
+      "updateProfileSuccess": "Profile updated successfull",
+      "categoryAdded": "Category added successfully",
+      "updateCategorySuccess": "Category updated successfull",
+      "deleteCategorySuccess": "Category deleted successfull",
+      "productAdded": "Product added successfully",
+      "updateProductSuccess": "Product updated successfull",
+      "deleteProductSuccess": "Product deleted successfull",
+      "updateUserSuccess": "User updated successfull",
+      "deleteUserSuccess": "User deleted successfull",
+      "updateOrderSuccess": "Order updated successfully",
+      "deleteOrderSuccess": "Order deleted successfully"
+    },
+    "menuItem": {
+      "addToCart": "Add to cart"
+    },
+    "profile": {
+      "title": "Profile",
+      "form": {
+        "name": {
+          "label": "Name",
+          "placeholder": "Enter your name"
+        },
+        "email": {
+          "label": "Email",
+          "placeholder": "Enter your email"
+        },
+        "phone": {
+          "label": "Phone",
+          "placeholder": "Enter your phone number",
+          "validation": {
+            "required": "Phone number is required",
+            "invalid": "Please enter a valid phone number"
+          }
+        },
+        "address": {
+          "label": "Street Address",
+          "placeholder": "Enter your address",
+          "validation": {
+            "required": "Address is required",
+            "invalid": "Please enter a valid address" 
+          }
+        },
+        "postalCode": {
+          "label": "Postal Code",
+          "placeholder": "Enter your postal code",
+          "validation": {
+            "required": "Postal code is required",
+            "invalid": "Please enter a valid postal code"
+          }
+        },
+        "city": {
+          "label": "City",
+          "placeholder": "Enter your city",
+          "validation": {
+            "required": "City is required",
+            "invalid": "Please enter a valid city"
+          }
+        },
+        "country": {
+          "label": "Country",
+          "placeholder": "Enter your country",
+          "validation": {
+            "required": "Country is required",
+            "invalid": "Please enter a valid country"
+          }
+        }
+      }
+    },
+    "admin": {
+      "tabs": {
+        "profile": "Profile",
+        "categories": "Categories",
+        "menuItems": "Menu Items",
+        "users": "Users",
+        "orders": "Orders"
+      },
+      "categories": {
+        "title": "Categories Management",
+        "description": "Create and manage your content categories",
+        "deleteTitle": "Delete Category",
+        "deleteDescription": "This action cannot be undone. This will permanently delete the category and remove it from our servers.",
+        "deleteError": "An error occurred while deleting the category",
+        "form": {
+          "title": "Add New Category",
+          "description": "Create a new category for your content organization",
+          "editName": "Edit Category Name",
+          "name": {
+            "label": "Category Name",
+            "placeholder": "Enter category name",
+            "validation": {
+              "required": "Category Name is required",
+              "invalid": "Please enter a valid category name"
+            }
+          }
+        },
+        "list": {
+          "title": "Existing Categories",
+          "description": "Manage your existing categories",
+          "noCategoriesFound": "No categories found",
+          "emptyStateMessage": "Start by creating your first category using the form on the left"
+        }
+      },
+      "menuItems": {
+        "createNewMenuItem": "Create new menu item",
+        "addItemSize": "Add item size",
+        "addExtraItem": "Add extra item",
+        "menuOption": {
+          "name": "Name",
+          "extraPrice": "Extra Price"
+        },
+        "form": {
+          "name": {
+            "label": "Item Name",
+            "placeholder": "Enter item name",
+            "validation": {
+              "required": "Item Name is required",
+              "invalid": "Please enter a valid item name"
+            }
+          },
+          "description": {
+            "label": "Description Name",
+            "placeholder": "Enter description name",
+            "validation": {
+              "required": "description Name is required",
+              "invalid": "Please enter a valid description name"
+            }
+          },
+          "basePrice": {
+            "label": "Base Price",
+            "placeholder": "Enter base price",
+            "validation": {
+              "required": "Base Price is required",
+              "invalid": "Please enter a valid base price"
+            }
+          },
+          "category": {
+            "validation": {
+              "required": "Category is required",
+              "invalid" : "Please enter a valid category"
+
+            }
+          },
+          "image": {
+            "validation": {
+              "required": "Product image is required",
+              "invalid": "Please enter a valid product image"
+            }
+          }
+        }
+      }
+    },
+    "category": "Category",
+    "save": "Save",
+    "edit": "Edit",
+    "delete": "Delete",
+    "cancel": "Cancel",
+    "creating": "Creating...",
+    "saving": "Saving...",
+    "deleting": "Deleting...",
+    "sizes": "Sizes",
+    "extrasIngredients": "Extras Ingredients",
+    "create": "Create",
+    "cart": {
+      "title": "Shopping Cart",
+      "noItemsInCart": "There are no items in your cart. Add some"
+    },
+    "copyRight": "© 2024 All rights reserved",
+    "noProductsFound": "No products found",
+    "noCategoriesFound": "No categories found"
+  }
